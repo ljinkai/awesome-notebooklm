@@ -14,6 +14,14 @@ A curated list of tools that extend, complement, or integrate with NotebookLM. O
 
 Free. No account required.
 
+**[FolioMark](https://chromewebstore.google.com/detail/foliomark/pnceclifmdhmhjlgcmjbdmndedncdcdl)** ([Website](https://getfoliomark.com/) · [GitHub](https://github.com/foliomark/foliomark)) — 100% browser-local Chrome extension for NotebookLM & Gemini Notebook (plus standalone local web tools for ChatGPT, DeepSeek & Claude):
+
+- **Native Office Math & Tables** — Exports notes and chats directly to editable Microsoft Word (`.docx` with native `<m:oMath>` equations & `\ce{}` chemistry), clean MathML PDF, and styled Excel (`.xlsx`).
+- **Mind Map Studio & Study Exports** — Full-screen widescreen mind map export (PNG, SVG, XMind `.mm`, OPML, Obsidian `.canvas`), Anki Flashcards CSV (MathJax-ready), Quiz, Audio `.m4a`, and Batch ZIP.
+- **Zero Uploads** — All parsing and packaging run locally inside your browser tab.
+
+Free tier (unlimited Copy Markdown & Ivory widescreen mind maps + daily exports) with an optional one-time Pro license. No account required.
+
 ---
 
 ## Note-Taking & PKM
