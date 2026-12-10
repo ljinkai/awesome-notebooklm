@@ -32,6 +32,7 @@ Official documentation, community hubs, tutorials, and learning resources for No
 ### Written
 
 - **[Google's NotebookLM Use Cases](https://notebooklm.google.com/about)** — Official examples from Google.
+- **[NotebookLM plan limits (Hypearium)](https://hypearium.com/en/guides/gemini-notebook-notebooklm-limits/)** — Compares how many notebooks and sources each Google AI plan allows, with a dated reference to Google Help.
 - **[Nat Eliason on NotebookLM](https://www.nateliason.com)** — Nat has written on PKM and AI-assisted reading workflows.
 - **[Tiago Forte / Building a Second Brain](https://www.buildingasecondbrain.com)** — While not NotebookLM-specific, the PARA method and CODE framework apply directly to how you organize NotebookLM outputs.
 
