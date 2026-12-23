@@ -86,6 +86,8 @@ How to connect NotebookLM with other tools in your stack.
 
 **[NotebookLM Hub](https://chromewebstore.google.com/detail/notebooklm-hub/opeemcbkbfbfdcbacbigjekphiclcegb?utm_source=github&utm_medium=awesome-list&utm_campaign=organic)** — Chrome extension that adds a persistent sidebar to NotebookLM with three capabilities: (1) **Source Manager** — add any webpage or YouTube link directly to your notebook without copy-pasting URLs, with live ingestion progress; (2) **Prompt Library** — 20+ built-in templates across Academic, Business, Content, and General categories, plus custom prompts you create inline using `{{variable}}` syntax; (3) **Notebook Switcher** — jump between notebooks without leaving the page. Prompts inject directly into NotebookLM's query box with one click. Pin any prompt to keep it at the top of the list across sessions.
 
+**[NotebookCat](https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk)** — Chrome extension that imports YouTube videos and playlists, open tabs, highlighted text, and web articles into NotebookLM as sources, in 15 languages. Free tier available; Pro is US$9.90/year or US$18 lifetime. Not affiliated with Google.
+
 ---
 
 ## Contributing
