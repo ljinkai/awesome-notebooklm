@@ -34,6 +34,7 @@ Official documentation, community hubs, tutorials, and learning resources for No
 - **[Google's NotebookLM Use Cases](https://notebooklm.google.com/about)** — Official examples from Google.
 - **[Nat Eliason on NotebookLM](https://www.nateliason.com)** — Nat has written on PKM and AI-assisted reading workflows.
 - **[Tiago Forte / Building a Second Brain](https://www.buildingasecondbrain.com)** — While not NotebookLM-specific, the PARA method and CODE framework apply directly to how you organize NotebookLM outputs.
+- **[Awesome Gemini Notebook Workflows](https://github.com/FrankKatty/awesome-gemini-notebook-workflows)** — CC0, vendor-neutral directory of export tools, step-by-step workflows, copy-ready prompts, and measured watermark geometry for Gemini Notebook (formerly NotebookLM); published in English, Chinese, Japanese, and Korean.
 
 ---
 
