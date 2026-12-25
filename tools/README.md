@@ -46,6 +46,8 @@ Free. No account required.
 
 **[PDF Expert](https://pdfexpert.com)** (macOS/iOS) — PDF reader with annotation. Annotated PDFs upload to NotebookLM; annotations are included in the ingested text.
 
+**[Notebook Studio](https://notebookstudio.app)** — Browser-local tools for NotebookLM (Gemini Notebook) exports: PDF slides to PowerPoint with editable text boxes, visible corner mark cleanup for PDF and PPTX files you have permission to edit, and Korean HWPX to plain text. Freemium with one free single-file watermark removal and download per day (no account required); extra downloads and editable PPTX conversion use one-time credit packs. Not affiliated with Google.
+
 ---
 
 ## Writing & Editing
