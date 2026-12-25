@@ -16,6 +16,18 @@ Free. No account required.
 
 ---
 
+## Agent Skills & Automation
+
+**[Gemini Notebook Learning Studio](https://github.com/lb1121/gemini-notebook-learning-studio)** — Open-source (Apache-2.0) Agent Skill compatible with Google Gemini CLI/Desktop, Claude Code, Codex, Cursor, Antigravity, and OpenClaw that turns any unfamiliar topic into a complete multi-format NotebookLM course:
+
+- **Primary-Source Curation** — Collects authoritative guides, papers, and documentation into an isolated NotebookLM notebook.
+- **11-Modality Studio Pipeline** — Uses audience-tailored prompts to generate Audio Overviews, Video Overviews, Slide Decks, Mind Maps, Infographics, Story Comics, Interactive Guides, Deep Reports, Data Tables, Flashcards, and Situational Quizzes, plus printable one-page visual cheat sheets.
+- **100% Offline HTML Study Desk** — Compiles all downloaded outputs into a zero-dependency local `index.html` study portal with persistent audio dock, adaptive day/night reading themes, and native offline interactive flashcards and quizzes.
+
+Free & open source (Python 3.10+ standard library only).
+
+---
+
 ## Note-Taking & PKM
 
 **[Obsidian](https://obsidian.md)** — Local-first markdown knowledge base with bidirectional linking and graph view. Pairs with NotebookLM via manual export workflow. See [Obsidian Integration Guide](../integrations/obsidian.md).

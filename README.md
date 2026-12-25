@@ -37,6 +37,7 @@ Step-by-step guides for common use cases.
 - [Research Workflow](workflows/research-workflow.md) — Systematic literature review and synthesis using NotebookLM
 - [Writing Workflow](workflows/writing-workflow.md) — From raw sources to polished draft
 - [PKM Workflow](workflows/pkm-workflow.md) — Personal knowledge management with NotebookLM + Obsidian/Notion
+- [4-Stage Multimodal Learning Workflow](workflows/learning-studio-workflow.md) — Mastering any unfamiliar topic from primary sources to audio, visual sheets, and situational quizzes
 
 ---
 
@@ -81,6 +82,10 @@ How to connect NotebookLM with other tools in your stack.
 ---
 
 ## Tools
+
+**Agent Skills & Open-Source Automation**
+
+**[Gemini Notebook Learning Studio](https://github.com/lb1121/gemini-notebook-learning-studio)** — Apache-2.0 open-source Agent Skill (for Gemini CLI/Desktop, Claude Code, Codex, Cursor, and OpenClaw) that curates primary sources into an isolated NotebookLM notebook, generates all 11 Studio learning formats with audience-tailored prompts, and compiles them into a zero-dependency, 100% offline HTML study desk (`index.html`) with persistent podcast playback, day/night themes, and native offline flashcards and quizzes.
 
 **Browser Extensions**
 
