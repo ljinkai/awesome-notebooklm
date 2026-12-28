@@ -14,6 +14,10 @@ A curated list of tools that extend, complement, or integrate with NotebookLM. O
 
 Free. No account required.
 
+**[Unflatten](https://chromewebstore.google.com/detail/lfiomnhadhfopkjafhfpbaaedgcfjlbl)** — Chrome extension (also a [web app](https://unflatten-slides.pages.dev/)) that turns NotebookLM slide decks, which download as flat pictures even in the PowerPoint export, into a .pptx with real, editable text boxes matched for size, colour and position. Speaker notes are kept. Runs on your own computer, so slides are not uploaded. Photos, icons and charts stay in the background image.
+
+First 3 slides of every deck free; $19 one-time for every slide. No account required.
+
 ---
 
 ## Note-Taking & PKM
