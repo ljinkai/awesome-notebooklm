@@ -86,6 +86,8 @@ How to connect NotebookLM with other tools in your stack.
 
 **[NotebookLM Hub](https://chromewebstore.google.com/detail/notebooklm-hub/opeemcbkbfbfdcbacbigjekphiclcegb?utm_source=github&utm_medium=awesome-list&utm_campaign=organic)** — Chrome extension that adds a persistent sidebar to NotebookLM with three capabilities: (1) **Source Manager** — add any webpage or YouTube link directly to your notebook without copy-pasting URLs, with live ingestion progress; (2) **Prompt Library** — 20+ built-in templates across Academic, Business, Content, and General categories, plus custom prompts you create inline using `{{variable}}` syntax; (3) **Notebook Switcher** — jump between notebooks without leaving the page. Prompts inject directly into NotebookLM's query box with one click. Pin any prompt to keep it at the top of the list across sessions.
 
+**[Add to NotebookLM](https://github.com/AndyShaman/add_to_NotebookLM)** ([Chrome Web Store](https://chromewebstore.google.com/detail/pdkgjccfmjghjelcogecndopngnjhope?utm_source=github&utm_medium=awesome-list&utm_campaign=ljinkai), [Docs](https://ai-handler.com/add-to-notebooklm/)) — Free, MIT open-source Chrome/Chromium extension and local MCP server for Gemini Notebook (NotebookLM). Supports one-click import of webpages, highlighted text, YouTube videos, Shorts, playlists, channels, comments, open tabs, and RSS feeds; exports chats to Markdown and PDF with citations; copies sources across notebooks and syncs Google Drive sources; connects Claude Desktop, Claude Code, Codex, Cursor, and VS Code via a zero-dependency local MCP bridge (`add-to-notebooklm-mcp`) over `127.0.0.1` without exporting Google cookies.
+
 ---
 
 ## Contributing

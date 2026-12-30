@@ -14,6 +14,14 @@ A curated list of tools that extend, complement, or integrate with NotebookLM. O
 
 Free. No account required.
 
+**[Add to NotebookLM](https://github.com/AndyShaman/add_to_NotebookLM)** ([Chrome Web Store](https://chromewebstore.google.com/detail/pdkgjccfmjghjelcogecndopngnjhope?utm_source=github&utm_medium=awesome-list&utm_campaign=ljinkai), [Docs](https://ai-handler.com/add-to-notebooklm/)) — Free, MIT open-source Chrome/Chromium extension and zero-dependency local MCP bridge for Gemini Notebook (NotebookLM):
+
+- **Bulk & YouTube Import** — One-click import of webpages, text selections (Highlight & Snipe), YouTube videos, Shorts, playlists, channels, comments, open tabs, and RSS feeds.
+- **Chat Export & Source Management** — Export NotebookLM chats to Markdown and PDF with citations, copy sources across notebooks, and batch-sync Google Drive sources.
+- **Local MCP Server (`add-to-notebooklm-mcp`)** — Connect Claude Desktop (`.mcpb`), Claude Code, Codex, Gemini CLI, Cursor, and VS Code over `127.0.0.1` with HMAC-SHA384 auth and zero cookie export.
+
+Free, open source (MIT). No account required.
+
 ---
 
 ## Note-Taking & PKM
