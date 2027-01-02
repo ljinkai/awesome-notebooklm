@@ -14,6 +14,8 @@ A curated list of tools that extend, complement, or integrate with NotebookLM. O
 
 Free. No account required.
 
+**[NoteVault](https://github.com/leeshixion/notevault)** — Browser extension that adds a local side panel on NotebookLM and Gemini Notebook for folders, tags, pins, and export. Notebooks stay in the browser; it does not use a NotebookLM API or upload notebooks. Free tier available; Pro is a one-time purchase.
+
 ---
 
 ## Note-Taking & PKM
